@@ -39,6 +39,6 @@
 在为英雄更换皮肤的同时，我们也为你准备了多款小兵的皮肤，包括冰雪节、电玩、泳池派对、源计划等等>，点击恢复默认即可取消设定。
 ![](https://raw.githubusercontent.com/Timewe/LOL-SkinBox/master/overview/%E5%B0%8F%E5%85%B53.jpg)
 
-#诗蓝LOL换肤盒子官网： http://box.skinx.cc
+#诗蓝LOL换肤盒子官网： http://box.shilanbox.com
 
 
